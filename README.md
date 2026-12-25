@@ -14,9 +14,9 @@
 
 Software engineer with 3 years of experience and a strong backend focus. I take products from requirements to design, development, testing, release and support.
 
-- 🤖 Built an **agentic AI assistant** for an enterprise SaaS platform
-- 🚀 Run **UAT-to-production migrations** and releases for a multi-tenant system
-- 🧪 Built a **laboratory management system** from scratch
+- 🤖 I build **agentic AI solutions** that turn plain-language requests into actions inside business applications
+-🚀 I handle **production deployments, data migrations and releases for multi-tenant platforms**
+-🧪 I deliver **enterprise software** from scratch, from requirements and database design to UI and deployment
 
 ## 🧩 What I can do
 
