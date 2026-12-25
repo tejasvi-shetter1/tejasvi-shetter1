@@ -111,7 +111,7 @@ flowchart LR
 | Software Engineer | GIPASS Engineering Services | Sep 2026 – Present |
 | Software Engineer | AIML Solutions Now | Jul 2025 – Sep 2026 |
 | Trainee Software Engineer | AIML Solutions Now | Dec 2024 – Jun 2025 |
-| Independent Learning and Projects | Full-stack development | Oct 2023 – Nov 2024 |
+| Freelance Projects | Full-stack development | Oct 2023 – Nov 2024 |
 | Programmer Analyst Trainee | Cognizant | Oct 2022 – Sep 2023 |
 
 ## 📜 Certifications
