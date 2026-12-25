@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0F172A,55:1E3A8A,100:0891B2&text=Tejasvi%20Shetter&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Full-Stack%20Engineer%20%7C%20Agentic%20AI%20%7C%20Production%20Deployment&descSize=18&descAlignY=57" width="100%" alt="Tejasvi Shetter: Full-Stack Engineer, Agentic AI, Production Deployment"/>
 
-**I build software from the database to the production server, and the AI layer on top of it.**
+**Turning complex business workflows into intelligent, production-ready software.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejasvi-shetter-a921441b1)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejasvishetter11@gmail.com)
@@ -100,7 +100,7 @@ flowchart LR
 | **Laboratory Information Management System** 🔒 | Replaces manual and Excel-based calibration work | FastAPI, PostgreSQL, React, TypeScript, Docker, Azure |
 | **Fuel demand forecasting** (POC) | Demand prediction for supply planning | Python, scikit-learn, Random Forest, ARIMA |
 | **EV charging station placement** (POC) | Location planning for charging infrastructure | Python, data analysis, optimization |
-| **Flower recognition** | Image classification | CNN, VGG-16, OpenCV |
+
 
 <sub>🔒 Professional work. The source code is private.</sub>
 
